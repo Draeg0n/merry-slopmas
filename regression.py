@@ -3,8 +3,8 @@ import numpy as np
 def pattern(x): #pattern can be any linear equation, it just has to be linear in order for it to fit the model.
     return 2 * float(x)
 
-def sigmoid(x):
-    return 1 / (1 + np.exp(-x))
+# def sigmoid(x):
+    # return 1 / (1 + np.exp(-x))
 
 def lossFunction(output, desired):
     cost = 0
